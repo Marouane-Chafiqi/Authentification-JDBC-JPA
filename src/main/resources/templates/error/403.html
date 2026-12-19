@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>403 - Accès refusé</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="box">
+    <h2>403 – Accès refusé</h2>
+    <p class="error">Vous n’avez pas le rôle nécessaire pour accéder à cette page.</p>
+    <a th:href="@{/home}">Retour à l’accueil</a>
+</div>
+</body>
+</html>

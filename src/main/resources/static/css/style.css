@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; margin-top: 80px; }
+.box { background: white; padding: 25px; border-radius: 8px; width: 340px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+input { width: 90%; padding: 8px; margin: 6px 0; border: 1px solid #ccc; border-radius: 5px; }
+button { padding: 8px 20px; border: none; border-radius: 5px; background: #2b5797; color: white; cursor: pointer; }
+button.btn-logout { background: #c0392b; }
+p.error { color: red; }
+p.logout { color: green; }
+ul { list-style: none; padding: 0; }
+li { margin: 8px 0; }
+a { color: #2b5797; }

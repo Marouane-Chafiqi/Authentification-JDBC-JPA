@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Espace Utilisateur</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="box">
+    <h2>Espace Utilisateur</h2>
+    <p>Accessible aux rôles USER et ADMIN.</p>
+    <p><a th:href="@{/home}">← Retour à l’accueil</a></p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit" class="btn-logout">Déconnexion</button>
+    </form>
+</div>
+</body>
+</html>

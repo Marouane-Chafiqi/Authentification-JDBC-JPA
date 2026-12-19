@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="box">
+    <h2>Bienvenue</h2>
+    <p>Connecté en tant que : <b sec:authentication="name">user</b></p>
+    <p>Rôles : <span sec:authentication="principal.authorities">ROLE_USER</span></p>
+    <ul>
+        <li><a th:href="@{/user/dashboard}">Espace Utilisateur</a></li>
+        <li sec:authorize="hasRole('ADMIN')"><a th:href="@{/admin/dashboard}">Espace Administrateur</a></li>
+    </ul>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit" class="btn-logout">Se déconnecter</button>
+    </form>
+</div>
+</body>
+</html>
